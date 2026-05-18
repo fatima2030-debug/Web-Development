@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="layout.css">
+</head>
+<body>
+
+     <div id="header">
+            <div class="container">
+                <nav>
+                    <span>Fatimah</span>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Service</a></li>
+                        <li><a href="#">Portolio</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </nav>
+            <div class="header-text">
+                    <p>UL/UX Designer</p>
+                    <h1>Hi, I'm <span>Fatima</span><br>Lawal From Nigeran</h1>
+                </div>    
+        <button onclick="toggleDarkMode()" class="mode-btn">🌙</button>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="hero fade-in">
+        <div class="hero-text">
+            <p>I design modern and responsive websites.</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+
+        <div class="hero-img">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80">
+        </div>
+    </section>
+
+   <!-- ---------about---------- -->
+        <div id="about">
+            <div class="container">
+                <div class="row">
+                    <div class="about-col-1">
+                        <Img src="Images/user.png">
+                    </div>
+                    <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p> A FULL-STACK DEVELOPER<br>is a versatile software professional proficient in both front-end (what the user sees) and<br>back-end (server-side logic and databases) development.
+                         They possess the skills to build and maintain an entire</br>web application from conception to deployment, making them valuable for their ability to manage a project end-to-end.</p></div>
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skill')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p> 
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>UI?UX</span>
+                                <br>Designing web/App interface
+                            </li>
+                            <li><span>Web Development</span><br>Web app Development</li>
+                            <li><span>App Development</span><br>Building Android/iOS apps</li>
+                        </ul>
+                    </div>
+                 <div class="tab-contents" id="exprience">
+                        <ul>
+                            <li>span>2021-Current</span><br>UI/UX Design Training at ET
+                            Institute</li>
+                            <li><span>2019-2021</span><br>Team lead at StarApp LLC</li>
+                            <li><span>2017-2019</span><br>UI/UX Design Executive at coin
+                            Digital Ltd.</li>
+                            <li><span>2016-2017</span><br>Internship at ekart ecommerce.</li>
+                        </ul>
+                        <div class="tab-contents" id="education">
+                            <ul>
+                                <li><span>2016</span><br>UI/UX Design Training at ET Institute</li>
+                                <li><span>2016</span><br>MBA from MIT Bangalore.</li>
+                                <li><span>2014</span><br>BBA from ISM Bagalore.</li>
+                            </ul>
+                        </div>
+                    </div>    
+                </div>  
+            </div>
+        </div>
+
+        
+    <!-- Projects -->
+    <section id="projects" class="projects fade-in">
+        <h2>My Projects</h2>
+
+        <div class="project-container">
+            <div class="project-card">Portfolio Website</div>
+            <div class="project-card">Landing Page</div>
+            <div class="project-card">Calculator App</div>
+        </div>
+    </section>
+
+     var tablinks = document.getElementByClassName("tab-links");
+    var tabcontents = document.getElementByClassName();
+
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.cassList.remove("active-link");
+        }
+        for(tablink of tabcontents){
+            tabcontents.classList.remove("active-link");
+        }
+        event.currentTraget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab")
+        }
+
+   <!-- Contact -->
+    <section id="contact" class="contact">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <p>Email: fatimaadewumi877@gmail.com</p>
+        <p>Phone: +234 9132699110</p>
+        <p>Offa, Nigeria</p>
+
+        <!-- Social Links -->
+        <div class="socials">
+            <a href="https://web.whatsapp.com/" target="_blank" class="whatsapp">WhatsApp</a>
+            <a href="https://www.facebook.com/profile.php?id=61555990966360" target="_blank" class="facebook">Facebook</a>
+            <a href="https://instagram.com" target="_blank" class="instagram">Instagram</a>
+            <a href="www.linkedin.com/in/lawal-fatimoh-b3b5503b4" target=>Linkdine</a>
+        </div>
+    </section>
+    
+
+    <footer>
+        <p>© 2026 My Portfolio</p>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a class="whatsapp-float" href="https://wa.me/234XXXXXXXXXX" target="_blank">
+        💬
+    </a>
+
+    <script>
+        function toggleDarkMode() {
+            document.body.classList.toggle("dark");
+        }
+    </script>
+
+</body>
+</html>
